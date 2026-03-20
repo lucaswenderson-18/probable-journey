@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sua Saúde Mental</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Parkinsans:wght@300..800&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="abas">
+            <div class="logo"><img src="/imagens/m.png"></div>
+            <button class="aba" onclick="mostrarAba(0)">Início</button>
+            <button class="aba" onclick="mostrarAba(1)">Mitos e Fatos</button>
+            <button class="aba" onclick="mostrarAba(2)">Autoajuda</button>
+            <button class="aba" onclick="mostrarAba(3)">Suporte Emocional</button>
+            <button class="aba" onclick="mostrarAba(4)">Teste Psicológico</button>
+        </div>
+        <div class="conteudo">
+            <div class="conteudo-aba" id="conteudo-0">
+                <h2>O que é saúde mental?</h2>
+                <p>Saúde mental é o equilíbrio que nos permite lidar com as emoções, enfrentar desafios, 
+                    tomar decisões e estabelecer relações saudáveis com outras pessoas. Ela envolve como pensamos, sentimos e agimos no dia a dia. 
+                    Saúde mental não significa apenas a ausência de doenças como depressão ou ansiedade; é também sobre encontrar bem-estar emocional,
+                     ter autoestima, saber lidar com o estresse e manter o controle em situações adversas. 
+                    Cuidar da saúde mental ajuda a viver uma vida mais plena e satisfatória, contribuindo para o nosso desenvolvimento pessoal.</p>
+
+                <h2>Por que é importante cuidar da saúde mental?</h2>
+                <p>Cuidar da saúde mental não é apenas uma questão de prevenir doenças, mas de garantir que você esteja emocionalmente preparado para viver bem. 
+                    Quando negligenciada, a saúde mental pode afetar o trabalho, os estudos, os relacionamentos e até a capacidade de desfrutar os momentos simples do dia a dia. 
+                    Adotar hábitos como fazer exercícios físicos, ter uma alimentação equilibrada, buscar apoio de amigos ou familiares e 
+                    aprender técnicas de relaxamento são maneiras eficazes de proteger a saúde mental. Além disso, o cuidado preventivo pode evitar problemas graves e ajudar a 
+                    identificar sinais precoces de condições como depressão e ansiedade, facilitando o tratamento e aumentando a qualidade de vida.</p>
+
+                <h2>Como reconhecer sinais de que a saúde mental precisa de atenção?</h2>
+                <p>Muitas vezes, não percebemos quando nossa saúde mental começa a precisar de cuidados. Algumas mudanças no comportamento, como tristeza excessiva,
+                     dificuldade de concentração, irritabilidade ou isolamento social, podem ser sinais de que algo não está bem. Também é comum experimentar mudanças no apetite, 
+                     distúrbios do sono ou falta de energia. Esses sinais não devem ser ignorados. Reconhecer que você ou alguém próximo precisa de ajuda é um passo importante 
+                     para promover o bem-estar e buscar apoio adequado.</p>
+
+                <h2>Saúde mental e saúde física</h2>
+                <p>A mente e o corpo estão interligados. Quando estamos sob muito estresse ou lidando com problemas emocionais, nosso corpo pode reagir de maneiras inesperadas,
+                     como dores musculares, palpitações cardíacas, alterações no apetite e insônia. Da mesma forma, problemas físicos, como doenças crônicas, podem levar ao isolamento,
+                      ao estresse emocional e até à depressão. Estudos mostram que pessoas com boa saúde mental se recuperam mais rapidamente de doenças físicas e têm uma maior expectativa de vida.
+                       Por isso, cuidar da saúde mental, seja por meio de terapia, meditação, exercícios físicos ou outras práticas, também promove benefícios diretos para o corpo.</p>
+                </div>
+            <div class="conteudo-aba" id="conteudo-1">
+                <p>A saúde mental ainda é cercada de muitos mitos e preconceitos que dificultam a compreensão e o acesso ao tratamento adequado. 
+                    Muitas pessoas acreditam que transtornos mentais estão ligados à fraqueza ou loucura, ou que apenas pessoas com problemas graves precisam de ajuda. 
+                    No entanto, a realidade é bem diferente: a saúde mental afeta todos, independentemente de idade, gênero ou condição social, e qualquer pessoa pode 
+                    enfrentar desafios emocionais ao longo da vida. Desmistificar esses mitos e entender os fatos sobre a saúde mental é essencial para promover uma sociedade 
+                    mais empática, onde as pessoas busquem ajuda sem medo de serem julgadas. Reconhecer os sinais, procurar apoio e quebrar estigmas é um passo importante para 
+                    o bem-estar emocional de todos. Mitos e fatos sobre saúde mental:</p>
+
+                    <h2>1. Quem vai ao psiquiatra é louco</h2>
+                    <p>Ir ao psiquiatra não significa ser "louco". Muitas pessoas buscam ajuda para questões emocionais como ansiedade, 
+                        depressão e estresse, que são comuns e tratáveis.</p>
+
+                    <h2>2. Pessoas com doenças mentais são perigosas</h2>
+                    <p>A maioria das pessoas com transtornos mentais não é violenta. O estigma de que pessoas com doenças mentais 
+                        são perigosas não tem base na realidade.</p>
+
+                    <h2>3. Depressão é apenas tristeza e vai passar com o tempo</h2>
+                    <p>A depressão é uma condição médica séria que afeta a vida de uma pessoa e precisa de tratamento. Não é algo que 
+                        "passa sozinho" sem ajuda.</p>
+
+                    <h2>4. Terapia é só para pesssoas fracas ou que não conseguem resolver seus próprios problemas</h2>
+                    <p>Buscar terapia é um sinal de força e autocuidado. Todos podem se beneficiar da terapia, seja para lidar 
+                        com dificuldades emocionais ou para crescer pessoalmente.</p>
+
+                    <h2>5. Não é necessário tratar problemas emocionais se a pessoa estiver fisicamente saudável</h2>
+                    <p>A saúde mental afeta a saúde física e vice-versa. Problemas emocionais não tratados podem levar a 
+                        doenças físicas, como hipertensão e doenças cardíacas.</p>
+
+                    <h2>6. Quem tem transtornos mentais não pode ter uma vida normal</h2>
+                    <p>Com o tratamento adequado, muitas pessoas com transtornos mentais podem viver uma vida plena, 
+                        mantendo relacionamentos saudáveis e carreiras bem-sucedidas.</p>
+
+                    <h2>7. Só quem tem um transtorno mental grave precisa de ajuda</h2>
+                    <p> Mesmo condições mais leves, como estresse e ansiedade, podem ser tratadas com eficácia.
+                         Não é necessário esperar que a situação piore.</p>
+
+                    <h2>8. Pessoas com transtorno de ansiedade só estão exagerando</h2>
+                    <p>A ansiedade é uma condição real e pode ser debilitante. Muitas pessoas com ansiedade têm 
+                        dificuldade em realizar atividades diárias, e o tratamento é essencial.</p>
+
+                    <h2>9. Medicamentos psiquiátricos são viciantes e não devem ser tomados</h2>
+                    <p>Embora alguns medicamentos psiquiátricos possam ter efeitos colaterais, a maioria não é viciante.
+                         Eles são usados para tratar condições como depressão e ansiedade, sob supervisão médica. </p>
+
+                    <h2>10. A saúde mental só afeta pessoas fracas e sem disciplina</h2>
+                    <p>Qualquer pessoa pode ser afetada por questões de saúde mental, independentemente de sua força emocional.
+                         Fatores como genética, estresse e ambiente influenciam a saúde mental </p>
+
+                    <h2>11. Pessoas com transtornos alimentares têm apenas problemas com comida</h2>
+                    <p>Transtornos alimentares, como anorexia e bulimia, estão frequentemente ligados a questões emocionais e 
+                        psicológicas, como ansiedade, depressão e baixa autoestima.</p>
+
+                    <h2>12. O estresse é uma parte normal da vida e não pode ser evitado</h2>
+                    <p>Embora o estresse seja comum, ele não precisa ser crônico. Existem maneiras eficazes de gerenciar o estresse,
+                         como meditação, terapia e mudanças no estilo de vida. </p>
+
+                    <h2>13. Problemas de saúde mental só afetam adultos, não crianças ou adolescentes</h2>
+                    <p>Crianças e adolescentes também podem enfrentar problemas de saúde mental, como ansiedade, 
+                        depressão e transtornos de comportamento. O diagnóstico precoce e o tratamento são essenciais.</p>
+
+                    <h2>14. Se você tiver uma vida boa, não precisa se preocupar com sua saúde mental</h2>
+                    <p>Mesmo pessoas com uma vida aparentemente estável podem ter problemas de saúde mental. 
+                        A saúde mental não depende apenas de fatores externos, mas também da saúde emocional e psicológica interna.</p>
+
+                    <h2>15. A terapia é uma perda de tempo e dinheiro</h2>
+                    <p> A terapia é um investimento valioso para o bem-estar emocional. Ela ajuda a entender melhor os 
+                        próprios sentimentos, lidar com problemas e melhorar a qualidade de vida. </p>
+
+                        <h2>Como se livrar desses preconceitos?</h2>
+                        <p>Superar os preconceitos sobre saúde mental começa em entender que todos podem passar por dificuldades emocionais,
+                             assim como enfrentamos problemas físicos. Procurar ajuda, como ir a um psicólogo ou psiquiatra, não significa fraqueza,
+                              mas sim coragem. Quando falamos abertamente sobre o tema, mostramos que não há nada de errado em pedir ajuda.
+                               Ouvir as pessoas sem julgar e mostrar empatia também é essencial, pois isso cria um ambiente seguro para que
+                                quem precisa de apoio se sinta à vontade para buscar ajuda. Ao desafiar os mitos e buscar informações
+                                 corretas sobre saúde mental, podemos ajudar a quebrar os estigmas e fazer com que mais pessoas se sintam
+                                  confortáveis cuidando de sua saúde emocional. Assim, todos podem se sentir acolhidos e apoiados sem medo
+                                   de serem julgados.</p>
+
+            </div>
+            <div class="conteudo-aba" id="conteudo-2">
+                <h2>Como saber se estou bem mentalmente?</h2>
+                <p>Saber se você está bem mentalmente envolve perceber como está se sentindo no dia a dia. Se você está se sentindo 
+                    constantemente triste, ansioso ou estressado, ou se está tendo dificuldades para lidar com suas emoções e pensamentos,
+                     pode ser um sinal de que algo não está bem. Outros sinais incluem insônia, mudanças no apetite, dificuldade de concentração,
+                      ou perda de interesse nas atividades que você normalmente gosta. Preste atenção aos seus sentimentos
+                       e comportamentos para perceber quando algo não está normal.
+                </p>
+
+                <h2>Como se autoajudar?</h2>
+                <p>Existem várias formas de se ajudar sozinho para melhorar sua saúde mental. Comece cuidando de sua rotina, garantindo que
+                     você tenha horários para trabalhar, descansar e se divertir. Exercícios físicos regulares, meditação, escrever sobre seus
+                      sentimentos ou praticar hobbies que você gosta podem ajudar a aliviar o estresse e melhorar o bem-estar. Também é
+                       importante praticar a autocompaixão, ou seja, ser gentil consigo mesmo e não se cobrar demais. Pequenos passos de autocuidado,
+                        como relaxar, ter momentos para si mesmo e focar no que te faz bem, são fundamentais.</p>
+
+                        <h2>Mídias que podem ajudar você a se cuidar</h2>
+                        <p>Cuidar da saúde mental envolve, muitas vezes, buscar recursos para aprender mais sobre si mesmo e sobre como
+                             lidar com os desafios emocionais. Além da terapia, livros e canais de comunicação podem ser aliados poderoso
+                             s nesse processo. Aqui estão algumas sugestões de livros e canais que podem te ajudar a se cuidar melhor:</p>
+
+                        <h2>Livros</h2>
+                       <ol type="1">
+                       <li>"O Poder do Agora" - Eckhart Tolle; Este livro é um clássico sobre a importância de viver no presente e aprender a lidar com a mente agitada. Ele oferece práticas e reflexões para ajudar a aliviar o estresse e a ansiedade.</li>
+                       <li>"Ansiedade: Como Enfrentar o Mal do Século" - Augusto Cury; Com uma abordagem prática, este livro aborda o impacto da ansiedade na vida das pessoas e oferece ferramentas para controlá-la e entender seus efeitos no corpo e na mente.</li>
+                       <li>"Mentes Ansiosas: O medo e ansiedade nossos de cada dia" - Ana Beatriz Barbosa Silva; A autora, psicóloga, explica de forma clara como a ansiedade pode afetar nossa vida e como podemos aprender a gerenciar nossos pensamentos e emoções de maneira mais saudável.</li>
+                       <li>"A Arte de Ser Feliz" - Arthur Schopenhauer; Um livro filosófico que trata sobre como encontrar a felicidade e o equilíbrio interior, baseado em reflexões profundas sobre a natureza humana e a vida cotidiana.</li>
+                       <li>"Você é Insubstituível" - Augusto Cury; Neste livro, o autor oferece uma reflexão sobre a importância de cuidar de si mesmo, reconhecendo o próprio valor e aprendendo a lidar com as adversidades da vida de maneira saudável.</li>
+                       <img src="/imagens/poderagora.jpg"> <img src="/imagens/ansiedade2.jpg"> <img src="/imagens/mentes.jpg"> 
+                       <img src="/imagens/feliz.png"> <img src="/imagens/voce.jpg">
+
+                       <h2>Canais no YouTube</h2>
+                        <ol type="1">
+                            <a href="https://www.youtube.com/@AlanaAnijar">
+                        <li>"Psicologia na Prática por Alana Anijar" - Com conteúdos voltados para o desenvolvimento pessoal e saúde mental, esse canal oferece dicas sobre como lidar com ansiedade, depressão, autoestima e outros desafios emocionais.</li>  </a>
+                            <a href="https://www.youtube.com/@serfelicidade">
+                        <li>"Ser Felicidade" - Este canal traz vídeos sobre saúde mental, autocuidado e bem-estar emocional, abordando temas como autoestima, técnicas de relaxamento e autocompaixão.</li>  </a>
+                            <a href="https://www.youtube.com/@MenteAbertaMindfulnessBrasil">
+                        <li>"Mente Aberta Mindfulness Brasil" - Focado em práticas de mindfulness e meditação, esse canal oferece vídeos sobre como reduzir o estresse e melhorar o foco e o bem-estar emocional por meio de práticas simples de atenção plena.</li> </a>
+                            <a href="https://www.youtube.com/@saudedamente1548">
+                        <li>"Saúde da Mente" -  O canal busca conscientizar e orientar os espectadores sobre como lidar com desafios emocionais e promover uma vida mais equilibrada, saudável e feliz.</li> </a>
+                            <a href="https://www.youtube.com/@VivaMelhorr">
+                        <li>"Viva Melhor" - Canal focado em saúde mental e qualidade de vida, com vídeos sobre como lidar com o estresse, manter uma rotina saudável e melhorar o equilíbrio emocional de forma prática e acessível.</li> </a>
+                       </ol>
+
+                       <h2>Como se cuidar fisicamente para ajudar a mente?</h2>
+                       <p>Cuidar da saúde física tem um grande impacto na saúde mental. Praticar atividades físicas regularmente ajuda a liberar hormônios que melhoram o humor e reduzem o estresse. Dormir bem também é essencial para o funcionamento do cérebro e para lidar com emoções de forma equilibrada. Uma alimentação saudável, rica em nutrientes, também contribui para o bem-estar emocional, assim como a hidratação. Evitar o consumo excessivo de substâncias como álcool ou drogas pode ajudar a prevenir problemas mentais, já que essas substâncias podem piorar a saúde emocional.</p>
+
+                       <h2>Como saber se preciso de ajuda psicológica?</h2>
+                       <p>É importante buscar ajuda psicológica se você perceber que está tendo dificuldades para lidar com seus sentimentos ou comportamentos, ou se essas dificuldades estiverem afetando negativamente sua vida cotidiana, como relacionamentos, trabalho ou saúde física. Se os sinais de estresse, ansiedade, tristeza ou falta de energia persistirem por um longo período, ou se você sentir que não consegue mais controlar suas emoções sozinho, um psicólogo pode ajudar a entender e tratar o que está acontecendo. A terapia não é apenas para quem está "muito mal", mas para qualquer pessoa que queira melhorar sua qualidade de vida e bem-estar emocional.</p>
+            </div>
+            <div class="conteudo-aba" id="conteudo-3">
+                <h2>A importância de receber apoio</h2>
+                <p>Receber apoio emocional é fundamental para manter a saúde mental e emocional em equilíbrio. Ninguém precisa enfrentar dificuldades sozinho, e buscar ajuda quando necessário é um sinal de força, não de fraqueza. O apoio de outras pessoas pode ajudar a aliviar o estresse, diminuir a ansiedade e oferecer perspectivas diferentes sobre a situação que você está enfrentando. O simples fato de ser ouvido e compreendido pode fazer toda a diferença no processo de cura emocional.</p>
+
+                <h2>Apoio de família e amigos</h2>
+                <p>A família e os amigos desempenham um papel essencial no apoio emocional. Quando nos sentimos compreendidos e apoiados por pessoas próximas, nossa autoestima e confiança aumentam, o que facilita o enfrentamento de desafios emocionais. Esses vínculos afetivos oferecem conforto e um espaço seguro para expressar sentimentos sem medo de julgamento. No entanto, é importante lembrar que, apesar de a família e os amigos serem fundamentais, nem sempre eles têm as ferramentas ou o conhecimento necessários para lidar com questões mais complexas de saúde mental. Nesse caso, a ajuda profissional se torna ainda mais importante.</p>
+
+                <h2>Apoio profissional</h2>
+                <p>Psicólogos e psiquiatras são profissionais altamente treinados para lidar com questões emocionais e psicológicas. O psicólogo trabalha com terapias para ajudar o paciente a entender melhor seus sentimentos, comportamentos e pensamentos, além de ensinar técnicas para lidar com situações difíceis. Já o psiquiatra é um médico especializado em saúde mental e, além de realizar diagnósticos, pode prescrever medicamentos para tratar transtornos mais graves, como depressão, ansiedade e outros distúrbios psiquiátricos. Ambos os profissionais são essenciais para quem precisa de apoio especializado e direcionado para melhorar o bem-estar emocional.</p>
+
+                <h2>Apoio online e lugares gratuitos</h2>
+                <p>Se você está passando por momentos difíceis e precisa de apoio imediato, existem vários serviços online e gratuitos para ajudar. O CVV (Centro de Valorização da Vida) oferece apoio emocional 24 horas por meio de um chat, telefone ou e-mail. O número é 188 e está disponível para quem precisar conversar ou desabafar. Além disso, o CAPS (Centro de Atenção Psicossocial) é uma unidade de saúde pública que oferece tratamento gratuito para pessoas com transtornos mentais graves, com apoio psicológico e psiquiátrico. Em muitas cidades, também existem ONGs e centros comunitários que oferecem apoio emocional de forma gratuita ou a baixo custo.</p>
+
+                <h2>Como pedir apoio?</h2>
+                <p>Falar sobre os próprios sentimentos pode ser desafiador, mas é um passo fundamental para cuidar da saúde mental e buscar o apoio necessário. O primeiro passo é reconhecer o que você está sentindo, o que pode ser feito ao refletir sobre suas emoções ou até mesmo escrevendo sobre elas. Após identificar o que está acontecendo, escolher alguém de confiança para conversar, como um amigo ou familiar, pode ser um bom começo. Se necessário, um profissional de saúde mental, como um psicólogo, pode oferecer apoio especializado. Ao falar sobre seus sentimentos, é importante ser honesto e direto. Não tenha medo de expressar o que está sentindo, mesmo que seja difícil ou confuso. Não hesite em pedir ajuda se sentir que não consegue lidar com as emoções sozinho. Lembre-se de que pedir ajuda é um ato de coragem, e você não precisa carregar o peso emocional sozinho. Se sentir medo ou insegurança em se abrir, comece aos poucos, falando de uma parte menor do que está sentindo, até que se sinta mais confortável. O suporte emocional é uma parte essencial do cuidado com a saúde mental. Se você sentir que está sobrecarregado ou precisando de ajuda, não hesite em buscar apoio, seja de amigos, familiares, profissionais ou serviços de apoio gratuitos.</p>
+               
+
+            </div>
+            <div class="conteudo-aba" id="conteudo-4">
+                <p>O questionário a seguir foi desenvolvido para ajudar você a refletir sobre seus sentimentos e emoções ao longo dos últimos dias. Ele serve como uma ferramenta de autoavaliação para identificar possíveis sinais de dificuldades emocionais e ajudar a reconhecer quando pode ser necessário buscar apoio profissional. Lembre-se de que este questionário não substitui a avaliação de um profissional de saúde mental, mas pode ser um primeiro passo importante para entender como você tem se sentido. Fonte: Este questionário é uma adaptação de ferramentas amplamente usadas em contextos de saúde mental, com base em práticas psicológicas de autoavaliação.</p>
+                <p>Instruções para Responder às Perguntas:</p>
+
+                <ol type="1">
+                    <li>Leia atentamente cada pergunta. Perguntas sobre como você tem se sentido nos últimos dias estão sendo feitas para entender seu estado emocional.</li>
+                    <li>Escolha a resposta mais adequada. Para cada pergunta, selecione uma das seguintes opções:</li>
+                    <ul type="square">
+                        <li>Bastante: O sentimento ocorre com intensidade significativa.</li>
+                        <li>Mais ou menos: O sentimento ocorre de maneira moderada.</li>
+                        <li>Um pouco: Você tem experimentado esse sentimento em um grau baixo.</li>
+                        <li>Não: Você não tem experimentado esse sentimento.</li>
+                    </ul>
+                    <li>Seja honesto com você mesmo.Não se preocupe em dar a resposta "certa" ou "errada". O mais importante é ser sincero(a) com seus próprios sentimentos.</li>
+                </ol>
+                   
+                
+               <form id="test-form">
+                <div class="question">
+                    <label for="q1">Você tem se sentido triste ultimamente?</label>
+                    <div class="options">
+                        <label><input type="radio" name="q1" value="4"> Bastante</label>
+                        <label><input type="radio" name="q1" value="3"> Um pouco</label>
+                        <label><input type="radio" name="q1" value="2"> Mais ou menos</label>
+                        <label><input type="radio" name="q1" value="1"> Não</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <label for="q2">Tem dificuldade em se concentrar nas suas atividades diárias?</label>
+                    <div class="options">
+                        <label><input type="radio" name="q2" value="4"> Bastante</label>
+                        <label><input type="radio" name="q2" value="3"> Um pouco</label>
+                        <label><input type="radio" name="q2" value="2"> Mais ou menos</label>
+                        <label><input type="radio" name="q2" value="1"> Não</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <label for="q3">Sente cansaço ou falta de energia frequentemente?</label>
+                    <div class="options">
+                        <label><input type="radio" name="q3" value="4"> Bastante</label>
+                        <label><input type="radio" name="q3" value="3"> Um pouco</label>
+                        <label><input type="radio" name="q3" value="2"> Mais ou menos</label>
+                        <label><input type="radio" name="q3" value="1"> Não</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <label for="q4">Percebe que está ansioso ou preocupado na maior parte do tempo?</label>
+                    <div class="options">
+                        <label><input type="radio" name="q4" value="4"> Bastante</label>
+                        <label><input type="radio" name="q4" value="3"> Um pouco</label>
+                        <label><input type="radio" name="q4" value="2"> Mais ou menos</label>
+                        <label><input type="radio" name="q4" value="1"> Não</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <label for="q5">Tem dificuldade em aproveitar atividades que antes te faziam feliz?</label>
+                    <div class="options">
+                        <label><input type="radio" name="q5" value="4"> Bastante</label>
+                        <label><input type="radio" name="q5" value="3"> Um pouco</label>
+                        <label><input type="radio" name="q5" value="2"> Mais ou menos</label>
+                        <label><input type="radio" name="q5" value="1"> Não</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <label for="q6">Sente que seus relacionamentos sociais estão sendo prejudicados?</label>
+                    <div class="options">
+                        <label><input type="radio" name="q6" value="4"> Bastante</label>
+                        <label><input type="radio" name="q6" value="3"> Um pouco</label>
+                        <label><input type="radio" name="q6" value="2"> Mais ou menos</label>
+                        <label><input type="radio" name="q6" value="1"> Não</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <label for="q7">Acha difícil compartilhar seus sentimentos com outras pessoas?</label>
+                    <div class="options">
+                        <label><input type="radio" name="q7" value="4"> Bastante</label>
+                        <label><input type="radio" name="q7" value="3"> Um pouco</label>
+                        <label><input type="radio" name="q7" value="2"> Mais ou menos</label>
+                        <label><input type="radio" name="q7" value="1"> Não</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <label for="q8">Pensa que seu estado emocional está atrapalhando seus estudos ou trabalho?</label>
+                    <div class="options">
+                        <label><input type="radio" name="q8" value="4"> Bastante</label>
+                        <label><input type="radio" name="q8" value="3"> Um pouco</label>
+                        <label><input type="radio" name="q8" value="2"> Mais ou menos</label>
+                        <label><input type="radio" name="q8" value="1"> Não</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <label for="q9">Tem dificuldade para dormir ou percebe que não está descansando o suficiente?</label>
+                    <div class="options">
+                        <label><input type="radio" name="q9" value="4"> Bastante</label>
+                        <label><input type="radio" name="q9" value="3"> Um pouco</label>
+                        <label><input type="radio" name="q9" value="2"> Mais ou menos</label>
+                        <label><input type="radio" name="q9" value="1"> Não</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <label for="q10">Se sente desconectado ou isolado das pessoas ao seu redor?</label>
+                    <div class="options">
+                        <label><input type="radio" name="q10" value="4"> Bastante</label>
+                        <label><input type="radio" name="q10" value="3"> Um pouco</label>
+                        <label><input type="radio" name="q10" value="2"> Mais ou menos</label>
+                        <label><input type="radio" name="q10" value="1"> Não</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <label for="q11">Percebe que está comendo mais ou menos do que o habitual?</label>
+                    <div class="options">
+                        <label><input type="radio" name="q11" value="4"> Bastante</label>
+                        <label><input type="radio" name="q11" value="3"> Um pouco</label>
+                        <label><input type="radio" name="q11" value="2"> Mais ou menos</label>
+                        <label><input type="radio" name="q11" value="1"> Não</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <label for="q12">Sente que tem pensamentos críticos ou negativos sobre si mesmo?</label>
+                    <div class="options">
+                        <label><input type="radio" name="q12" value="4"> Bastante</label>
+                        <label><input type="radio" name="q12" value="3"> Um pouco</label>
+                        <label><input type="radio" name="q12" value="2"> Mais ou menos</label>
+                        <label><input type="radio" name="q12" value="1"> Não</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <label for="q13">Acredita que tem cuidado bem da sua saúde física e mental?</label>
+                    <div class="options">
+                        <label><input type="radio" name="q13" value="4"> Bastante</label>
+                        <label><input type="radio" name="q13" value="3"> Um pouco</label>
+                        <label><input type="radio" name="q13" value="2"> Mais ou menos</label>
+                        <label><input type="radio" name="q13" value="1"> Não</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <label for="q14">Já evitou situações ou lugares por conta do seu estado emocional?</label>
+                    <div class="options">
+                        <label><input type="radio" name="q14" value="4"> Bastante</label>
+                        <label><input type="radio" name="q14" value="3"> Um pouco</label>
+                        <label><input type="radio" name="q14" value="2"> Mais ou menos</label>
+                        <label><input type="radio" name="q14" value="1"> Não</label>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <label for="q15">Você sente que sua saúde mental tem piorado recentemente?</label>
+                    <div class="options">
+                        <label><input type="radio" name="q15" value="4"> Bastante</label>
+                        <label><input type="radio" name="q15" value="3"> Um pouco</label>
+                        <label><input type="radio" name="q15" value="2"> Mais ou menos</label>
+                        <label><input type="radio" name="q15" value="1"> Não</label>
+                    </div>
+                </div>
+                <button type="button" onclick="calcularResultado()">Ver Resultado</button>
+                <div id="resultado" class="resultado" style="display: none;"></div>
+                </div>
+ 
+               </form>
+            </div>
+    
+        <footer>
+            <p>EEEP Professora Luiza de Teodoro Vieira</p>
+            <p>AV. XXV, 450 - Jereissaiti II, Pacatuba - CE, 61814-148</p>
+            <p>Por Álex dos Santos, Emilly de Oliveira, Gabriella Gomes, Lucas Wenderson.</p>
+            <p>© Ratos da Web. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

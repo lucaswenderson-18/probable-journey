@@ -1,0 +1,187 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    font-family: "Parkinsans", sans-serif;
+    font-size: 20px;
+}
+
+.container {
+    margin: 0;
+    width: 100%;
+}
+
+.abas {
+    display: flex;
+    background-color: #44b5e1;
+    padding: 35px;
+}
+
+.aba {
+    color: white;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    font-family: "Parkinsans", sans-serif;
+    font-weight: 500;
+   justify-content: space-evenly;
+}
+
+.aba:hover {
+    background-color: #3d9dc3;
+    border-radius: 20px;   
+}
+
+.logo {
+    height: 30px;
+    width: 30px;
+    margin-left: 80px;
+}
+
+.logo img {
+    position: relative;
+    height: 200px;
+    width: 200px;
+    bottom: 60px;
+    right: 100px;  
+}
+
+.conteudo {
+    margin-top: 35px;
+    margin-bottom: 35px;
+    margin-left: 60px;
+    margin-right: 60px;
+    height: fit-content;
+}
+
+.conteudo-aba {
+    display: none;
+    font-size: 20px;
+}
+
+.conteudo-aba.active {
+    display: block;
+}
+
+input[type="radio"] {
+    width: 15px;
+    height: 15px;
+    appearance: none; /* Remove o estilo padrão */
+    border-radius: 50%;
+    border: 2px solid #111111;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+
+  input[type="radio"]:checked {
+    background-color: #66b4d3; /* Cor quando selecionado */
+  }
+
+  input[type="radio"]:checked::before {
+    content: "";
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #66b4d3; /* Cor interna quando selecionado */
+  }
+
+footer {
+    display: block;
+    width: 100%;
+    color: rgb(255, 255, 255);
+    background-color: #44b5e1;
+    position: absolute;
+    padding: 3px;
+    flex-direction: column;
+    text-align: center; 
+    
+}
+
+.footer p {
+    display: block;
+    font-weight: 410;
+     
+    
+   }
+
+.options{
+    flex-direction: column;
+    display: flex;
+}
+
+.question {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 10px;
+}
+ 
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #55a1c0;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #367791;
+}
+
+.resultado {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #c6e4f3;
+    border-radius: 20px;
+    display: none;
+}
+
+form {
+    border-style: solid;
+    background-color: #f1fbff;
+    border-color: #41798f;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+h2 {
+    font-size: 25px;
+    font-weight: 450;
+}
+
+ol {
+    font-size: 20px;
+}
+
+li {
+    margin-bottom: 15px;
+}
+
+ol img {
+    padding: 30px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a:hover {
+    color: #44b5e1;
+    text-decoration: underline;
+}
+
+
+
+
+
